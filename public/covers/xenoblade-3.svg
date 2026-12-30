@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 420" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="300" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="55%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#3F1D2E"/>
+    </linearGradient>
+    <linearGradient id="blade" x1="90" y1="110" x2="210" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F43F5E"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+  <rect width="300" height="420" rx="18" fill="url(#bg)"/>
+  <path d="M98 184 C98 148 138 148 150 184 C162 220 202 220 202 184 C202 148 162 148 150 184 C138 220 98 220 98 184 Z" stroke="url(#blade)" stroke-width="8" stroke-linecap="round"/>
+  <line x1="150" y1="108" x2="150" y2="262" stroke="#E2E8F0" stroke-width="3" stroke-opacity="0.7"/>
+  <circle cx="150" cy="184" r="10" fill="#F8FAFC"/>
+  <rect x="0" y="0" width="84" height="52" rx="18" fill="#E60012"/>
+  <rect x="0" y="26" width="84" height="26" fill="#E60012"/>
+  <rect x="52" y="0" width="32" height="52" fill="#E60012"/>
+  <text x="16" y="31" fill="#FFFFFF" font-family="system-ui, sans-serif" font-weight="800" font-size="13" letter-spacing="0.06em">SWITCH</text>
+  <text x="24" y="338" fill="#FDA4AF" font-family="system-ui, sans-serif" font-weight="700" font-size="11" letter-spacing="0.14em">XENOBLADE CHRONICLES</text>
+  <text x="24" y="370" fill="#FFFFFF" font-family="system-ui, sans-serif" font-weight="800" font-size="24">异度神剑3</text>
+  <text x="24" y="394" fill="#94A3B8" font-family="system-ui, sans-serif" font-weight="500" font-size="12">Xenoblade Chronicles 3</text>
+</svg>

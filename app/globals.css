@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+:root {
+  --surface-canvas: #f6f5f2;
+  --surface-card: #ffffff;
+  --surface-subtle: #f1efe9;
+  --border-hairline: #e5e2db;
+  --border-strong: #d4d0c7;
+  --ink-primary: #18181b;
+  --ink-secondary: #57534e;
+  --ink-muted: #78716c;
+  --accent-crimson: #e60012;
+  --accent-crimson-dark: #c4000f;
+  --accent-crimson-soft: #fef2f2;
+  --accent-teal: #0e7490;
+  --accent-teal-soft: #ecfeff;
+  --accent-emerald: #15803d;
+  --accent-emerald-soft: #f0fdf4;
+}
+
+@theme inline {
+  --color-canvas: var(--surface-canvas);
+  --color-card: var(--surface-card);
+  --color-subtle: var(--surface-subtle);
+  --color-hairline: var(--border-hairline);
+  --color-ink: var(--ink-primary);
+  --color-ink-secondary: var(--ink-secondary);
+  --color-ink-muted: var(--ink-muted);
+  --color-crimson: var(--accent-crimson);
+  --color-teal: var(--accent-teal);
+  --font-sans: var(--font-geist-sans), "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+html {
+  background-color: var(--surface-canvas);
+  color: var(--ink-primary);
+}
+
+body {
+  background-color: var(--surface-canvas);
+  color: var(--ink-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.tabular-price {
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.02em;
+}
+
+.surface-card {
+  background-color: var(--surface-card);
+  border: 1px solid var(--border-hairline);
+  box-shadow:
+    0 1px 2px rgba(24, 24, 27, 0.04),
+    0 6px 20px -12px rgba(24, 24, 27, 0.08);
+}
+
+.surface-card-interactive {
+  background-color: var(--surface-card);
+  border: 1px solid var(--border-hairline);
+  box-shadow:
+    0 1px 2px rgba(24, 24, 27, 0.04),
+    0 6px 20px -12px rgba(24, 24, 27, 0.08);
+  transition:
+    transform 160ms cubic-bezier(0.2, 0.8, 0.2, 1),
+    box-shadow 160ms cubic-bezier(0.2, 0.8, 0.2, 1),
+    border-color 160ms ease;
+}
+
+.surface-card-interactive:hover {
+  transform: translateY(-2px);
+  border-color: var(--border-strong);
+  box-shadow:
+    0 4px 12px rgba(24, 24, 27, 0.06),
+    0 16px 32px -16px rgba(24, 24, 27, 0.14);
+}

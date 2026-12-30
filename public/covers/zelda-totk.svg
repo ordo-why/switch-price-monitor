@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 420" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="300" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B2E2A"/>
+      <stop offset="55%" stop-color="#134E4A"/>
+      <stop offset="100%" stop-color="#0A1F24"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="90" y1="85" x2="210" y2="275" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDE68A"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+  </defs>
+  <rect width="300" height="420" rx="18" fill="url(#bg)"/>
+  <circle cx="150" cy="185" r="96" stroke="#2DD4BF" stroke-opacity="0.22" stroke-width="2" stroke-dasharray="6 6"/>
+  <circle cx="150" cy="185" r="68" stroke="url(#gold)" stroke-width="3" stroke-opacity="0.85"/>
+  <polygon points="150,128 184,188 116,188" fill="none" stroke="url(#gold)" stroke-width="3.5"/>
+  <polygon points="150,188 167,218 133,218" fill="url(#gold)" fill-opacity="0.9"/>
+  <polygon points="116,188 133,218 99,218" fill="url(#gold)" fill-opacity="0.65"/>
+  <polygon points="184,188 201,218 167,218" fill="url(#gold)" fill-opacity="0.65"/>
+  <rect x="0" y="0" width="84" height="52" rx="18" fill="#E60012"/>
+  <rect x="0" y="26" width="84" height="26" fill="#E60012"/>
+  <rect x="52" y="0" width="32" height="52" fill="#E60012"/>
+  <text x="16" y="31" fill="#FFFFFF" font-family="system-ui, sans-serif" font-weight="800" font-size="13" letter-spacing="0.06em">SWITCH</text>
+  <text x="24" y="338" fill="#FDE68A" font-family="system-ui, sans-serif" font-weight="700" font-size="11" letter-spacing="0.16em">THE LEGEND OF ZELDA</text>
+  <text x="24" y="370" fill="#FFFFFF" font-family="system-ui, sans-serif" font-weight="800" font-size="24">王国之泪</text>
+  <text x="24" y="394" fill="#99F6E4" font-family="system-ui, sans-serif" font-weight="500" font-size="12">Tears of the Kingdom</text>
+</svg>
