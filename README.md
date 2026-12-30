@@ -11,7 +11,11 @@
 npm install
 
 # 2. 直接启动（默认 STORAGE_MODE=local，首次访问自动生成 data/switch-monitor.json 种子数据）
-npm run dev
+# 启动并自动打开浏览器：
+npm run dev:open
+
+# 若不需要自动打开浏览器，可改为运行：
+# npm run dev
 ```
 
 打开 `http://localhost:3000` 即可使用默认本地账号登录并体验全部功能（可在 `.env.local` 中修改）：
